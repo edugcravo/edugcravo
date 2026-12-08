@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Eduardo Cravo, dev full-stack, criador do Rezenha e do DevLens PRO" width="100%" />
+<img src="./header.svg" alt="Eduardo Cravo, dev full-stack, criador do Rezenha e do DevLens PRO" width="100%" />
 
 <p align="center">
   <a href="https://rezenha.com"><img src="https://img.shields.io/badge/REZENHA-30D158?style=flat-square&labelColor=0A0F0A" alt="Rezenha" /></a>
