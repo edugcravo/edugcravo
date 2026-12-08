@@ -42,7 +42,7 @@
   <text x="80" y="370" class="sans up d5" font-size="20" font-weight="600" fill="#FFFFFF">iOS, Android e web</text>
   <text x="440" y="340" class="mono up d4" font-size="13" fill="#6B7A6B" letter-spacing="2">PAGAMENTOS</text>
   <text x="440" y="370" class="sans up d5" font-size="20" font-weight="600" fill="#FFFFFF">PIX e cartão, com repasse à quadra</text>
-  <text x="800" y="340" class="mono up d4" font-size="13" fill="#6B7A6B" letter-spacing="2">STACK</text>
-  <text x="800" y="370" class="sans up d5" font-size="20" font-weight="600" fill="#FFFFFF">React Native, Next.js, tRPC</text>
+  <text x="800" y="340" class="mono up d4" font-size="13" fill="#6B7A6B" letter-spacing="2">O QUE TEM</text>
+  <text x="800" y="370" class="sans up d5" font-size="20" font-weight="600" fill="#FFFFFF">Reserva, racha, times e torneios</text>
   <text x="1120" y="284" class="mono up d4" font-size="14" fill="#30D158" letter-spacing="2" text-anchor="end">REZENHA.COM →</text>
 </svg>
