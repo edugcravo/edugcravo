@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 294" width="100%" role="img" aria-label="Ferramentas: TypeScript, React Native, Expo, Next.js, tRPC, Prisma, PostgreSQL, Supabase, Tailwind, Angular, JavaScript, Python, FastAPI, MySQL, HTML, CSS, Apache">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#30D158" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A0F0A" stop-opacity="0"/><stop offset="1" stop-color="#0A0F0A"/></linearGradient>
+    <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+    .draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:0}
+    
+    /*anim*/
+    .up{opacity:0;animation:up .7s ease-out forwards}
+    .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}.d5{animation-delay:.95s}
+    .draw{stroke-dashoffset:var(--len,1200);animation:draw 1.8s ease-out .3s forwards}
+    .cur{animation:blink 1s steps(1) infinite}
+    
+    @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}.draw{stroke-dashoffset:0}.r2,.r3{opacity:0}.r1{opacity:1}}
+    /*end*/
+  </style>
+  </defs>
+  <rect width="1200" height="294" fill="#0A0F0A"/>
+  <rect width="1200" height="294" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="292" fill="none" stroke="#30D158" stroke-opacity="0.28" stroke-width="2"/>
+  <rect width="6" height="294" fill="#30D158"/>
+  <text x="80" y="72" class="mono up d1" font-size="16" fill="#30D158" letter-spacing="3">05 / FERRAMENTAS</text>
+  <text x="1120" y="72" class="mono up d1" font-size="16" fill="#6B7A6B" letter-spacing="2" text-anchor="end">VERDE = DIA A DIA</text>
+  <g class="up" style="animation-delay:0.20s"><rect x="80" y="112" width="130" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="145" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">TypeScript</text></g>
+  <g class="up" style="animation-delay:0.26s"><rect x="220" y="112" width="151" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="295.5" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">React Native</text></g>
+  <g class="up" style="animation-delay:0.32s"><rect x="381" y="112" width="66" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="414" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">Expo</text></g>
+  <g class="up" style="animation-delay:0.38s"><rect x="457" y="112" width="98" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="506" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">Next.js</text></g>
+  <g class="up" style="animation-delay:0.44s"><rect x="565" y="112" width="66" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="598" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">tRPC</text></g>
+  <g class="up" style="animation-delay:0.50s"><rect x="641" y="112" width="88" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="685" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">Prisma</text></g>
+  <g class="up" style="animation-delay:0.56s"><rect x="739" y="112" width="130" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="804" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">PostgreSQL</text></g>
+  <g class="up" style="animation-delay:0.62s"><rect x="879" y="112" width="109" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="933.5" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">Supabase</text></g>
+  <g class="up" style="animation-delay:0.68s"><rect x="998" y="112" width="109" height="40" fill="#30D158" fill-opacity="0.1" stroke="#30D158" stroke-opacity="0.9" stroke-width="1.5"/><text x="1052.5" y="138" class="mono" font-size="17" fill="#FFFFFF" text-anchor="middle">Tailwind</text></g>
+  <text x="80" y="190" class="mono up d3" font-size="13" fill="#6B7A6B" letter-spacing="2">TAMBÉM USO</text>
+  <g class="up" style="animation-delay:0.20s"><rect x="80" y="210" width="98" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="129" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">Angular</text></g>
+  <g class="up" style="animation-delay:0.26s"><rect x="188" y="210" width="130" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="253" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">JavaScript</text></g>
+  <g class="up" style="animation-delay:0.32s"><rect x="328" y="210" width="88" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="372" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">Python</text></g>
+  <g class="up" style="animation-delay:0.38s"><rect x="426" y="210" width="98" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="475" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">FastAPI</text></g>
+  <g class="up" style="animation-delay:0.44s"><rect x="534" y="210" width="77" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="572.5" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">MySQL</text></g>
+  <g class="up" style="animation-delay:0.50s"><rect x="621" y="210" width="66" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="654" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">HTML</text></g>
+  <g class="up" style="animation-delay:0.56s"><rect x="697" y="210" width="56" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="725" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">CSS</text></g>
+  <g class="up" style="animation-delay:0.62s"><rect x="763" y="210" width="88" height="40" fill="#0A0F0A" fill-opacity="1" stroke="#6B7A6B" stroke-opacity="0.6" stroke-width="1.5"/><text x="807" y="236" class="mono" font-size="17" fill="#C9D1C9" text-anchor="middle">Apache</text></g>
+
+</svg>

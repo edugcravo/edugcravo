@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="100%" role="img" aria-label="USS SUPORTE: Chamados de TI">
+  <defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#30D158" stroke-opacity="0.07"/></pattern><style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+    .draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:0}
+    
+    /*anim*/
+    .up{opacity:0;animation:up .7s ease-out forwards}
+    .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}.d5{animation-delay:.95s}
+    .draw{stroke-dashoffset:var(--len,1200);animation:draw 1.8s ease-out .3s forwards}
+    .cur{animation:blink 1s steps(1) infinite}
+    
+    @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}.draw{stroke-dashoffset:0}.r2,.r3{opacity:0}.r1{opacity:1}}
+    /*end*/
+  </style></defs>
+  <rect width="600" height="240" fill="#0A0F0A"/><rect width="600" height="240" fill="url(#grid)"/>
+  <rect x="1" y="1" width="598" height="238" fill="none" stroke="#30D158" stroke-opacity="0.28" stroke-width="2"/>
+  <rect width="6" height="240" fill="#30D158"/>
+  <text x="44" y="62" class="mono up d1" font-size="20" fill="#30D158" letter-spacing="3">04.3 / PROJETO</text>
+  <text x="42" y="132" class="sans up d2" font-size="52" font-weight="800" fill="#FFFFFF">USS SUPORTE</text>
+  <text x="44" y="178" class="sans up d3" font-size="26" fill="#C9D1C9">Chamados de TI</text>
+  <text x="556" y="62" class="mono up d1" font-size="20" fill="#6B7A6B" text-anchor="end">→</text>
+</svg>

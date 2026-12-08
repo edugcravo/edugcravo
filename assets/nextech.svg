@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Nextech: sites e sistemas sob medida para empresas.">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#30D158" stroke-opacity="0.07"/></pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0A0F0A" stop-opacity="0"/><stop offset="1" stop-color="#0A0F0A"/></linearGradient>
+    <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}
+    .sans{font-family:"Segoe UI",Helvetica,Arial,sans-serif}
+    .draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:0}
+    .bar{transform-box:fill-box;transform-origin:bottom}
+    /*anim*/
+    .up{opacity:0;animation:up .7s ease-out forwards}
+    .d1{animation-delay:.15s}.d2{animation-delay:.35s}.d3{animation-delay:.55s}.d4{animation-delay:.75s}.d5{animation-delay:.95s}
+    .draw{stroke-dashoffset:var(--len,1200);animation:draw 1.8s ease-out .3s forwards}
+    .cur{animation:blink 1s steps(1) infinite}
+    .bar{transform:scaleY(0);animation:grow .8s cubic-bezier(.2,.8,.2,1) forwards}
+    .b1{animation-delay:0.50s}.b2{animation-delay:0.65s}.b3{animation-delay:0.80s}.b4{animation-delay:0.95s}.b5{animation-delay:1.10s}
+    @keyframes grow{to{transform:scaleY(1)}}
+    @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes blink{50%{opacity:0}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}.up{opacity:1}.draw{stroke-dashoffset:0}.r2,.r3{opacity:0}.r1{opacity:1}}
+    /*end*/
+  </style>
+  </defs>
+  <rect width="1200" height="320" fill="#0A0F0A"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="318" fill="none" stroke="#30D158" stroke-opacity="0.28" stroke-width="2"/>
+  <rect width="6" height="320" fill="#30D158"/>
+  <text x="80" y="72" class="mono up d1" font-size="16" fill="#30D158" letter-spacing="3">03 / SERVIÇOS</text>
+  <text x="76" y="158" class="sans up d2" font-size="84" font-weight="800" fill="#FFFFFF" letter-spacing="-1">NEXTECH</text>
+  <text x="80" y="208" class="sans up d3" font-size="22" fill="#C9D1C9">Sites e sistemas sob medida para empresas que querem vender mais.</text>
+  <text x="80" y="268" class="mono up d4" font-size="14" fill="#6B7A6B" letter-spacing="2">LANDING PAGES · E-COMMERCE · SISTEMAS · HOSPEDAGEM E SUPORTE</text>
+  <path d="M900 212H1120" stroke="#30D158" stroke-width="2.5"/>
+  <rect class="bar b1" x="912" y="172" width="26" height="40" fill="#30D158" fill-opacity="0.35"/>
+  <rect class="bar b2" x="954" y="148" width="26" height="64" fill="#30D158" fill-opacity="0.51"/>
+  <rect class="bar b3" x="996" y="156" width="26" height="56" fill="#30D158" fill-opacity="0.6699999999999999"/>
+  <rect class="bar b4" x="1038" y="116" width="26" height="96" fill="#30D158" fill-opacity="0.83"/>
+  <rect class="bar b5" x="1080" y="80" width="26" height="132" fill="#30D158" fill-opacity="0.99"/>
+  <text x="1120" y="72" class="mono up d1" font-size="16" fill="#6B7A6B" letter-spacing="2" text-anchor="end">PEDIR ORÇAMENTO →</text>
+</svg>
